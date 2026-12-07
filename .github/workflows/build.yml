@@ -121,6 +121,10 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: platforms;android-37
+
       - run: npm ci
       - run: npx cap sync android
 
@@ -128,7 +132,13 @@ jobs:
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          if ! ./gradlew assembleDebug --no-daemon --console=plain > gradle.log 2>&1; then
+            tail -n 80 gradle.log
+            # Surface the reason as an annotation so it is visible without opening the log.
+            msg=$(grep -A 12 "What went wrong" gradle.log | head -n 14 | tr '\n' ' ' | cut -c1-900)
+            echo "::error title=Gradle build failed::${msg:-see log}"
+            exit 1
+          fi
           cp app/build/outputs/apk/debug/app-debug.apk ../NetNeedle-android-preview.apk
 
       - uses: actions/upload-artifact@v4
