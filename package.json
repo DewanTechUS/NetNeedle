@@ -13,6 +13,7 @@
     "mobile:sync": "cap sync",
     "android:open": "cap open android",
     "ios:open": "cap open ios",
+    "tauri": "tauri",
     "desktop:icons": "tauri icon web/icons/icon-rounded-1024.png",
     "desktop:dev": "tauri dev",
     "desktop:build": "tauri build"

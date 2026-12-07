@@ -63,7 +63,7 @@ docs/PUBLISHING.md      Step-by-step: website, Google Play, App Store, desktop
 
 ## Run and build
 
-Requires Node.js 18+.
+Requires Node.js 24+.
 
 ```bash
 npm install
