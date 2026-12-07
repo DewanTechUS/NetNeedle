@@ -1,0 +1,12 @@
+{
+  "appId": "com.netneedle.app",
+  "appName": "NetNeedle",
+  "webDir": "web",
+  "backgroundColor": "#f4f2ee",
+  "ios": {
+    "contentInset": "never"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

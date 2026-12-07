@@ -1,0 +1,22 @@
+[package]
+name = "netneedle"
+version = "1.0.0"
+description = "NetNeedle internet speed test and live network monitor"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+serde = { version = "1", features = ["derive"] }
+# Only the network part of sysinfo: device-wide byte counters on Windows, macOS and Linux.
+sysinfo = { version = "0.40", default-features = false, features = ["network"] }
+
+# Small, fast release builds.
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

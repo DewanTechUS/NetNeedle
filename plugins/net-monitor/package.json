@@ -1,0 +1,28 @@
+{
+  "name": "netneedle-net-monitor",
+  "version": "1.0.0",
+  "description": "NetNeedle's native network monitor: live device-wide download/upload counters and an Android status-bar speed meter.",
+  "type": "module",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true,
+  "files": [
+    "index.js",
+    "android/src/main/",
+    "android/build.gradle",
+    "ios/Sources",
+    "Package.swift",
+    "NetneedleNetMonitor.podspec"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=9.0.0"
+  }
+}

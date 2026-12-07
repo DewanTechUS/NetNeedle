@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NetNeedle</string>
+    <string name="title_activity_main">NetNeedle</string>
+    <string name="package_name">com.netneedle.app</string>
+    <string name="custom_url_scheme">com.netneedle.app</string>
+</resources>

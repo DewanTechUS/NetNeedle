@@ -1,0 +1,31 @@
+{
+  "name": "netneedle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple, lightweight internet speed test for web, iOS, Android and desktop.",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs 5173",
+    "icons": "node scripts/make-icons.mjs",
+    "mobile:assets": "capacitor-assets generate --android --ios --iconBackgroundColor \"#2fb39f\" --iconBackgroundColorDark \"#2a6fa0\" --splashBackgroundColor \"#f4f2ee\" --splashBackgroundColorDark \"#111316\"",
+    "android:add": "cap add android",
+    "ios:add": "cap add ios",
+    "mobile:sync": "cap sync",
+    "android:open": "cap open android",
+    "ios:open": "cap open ios",
+    "desktop:icons": "tauri icon web/icons/icon-rounded-1024.png",
+    "desktop:dev": "tauri dev",
+    "desktop:build": "tauri build"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.0",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/ios": "^9.1.0",
+    "@tauri-apps/cli": "^2.13.0"
+  },
+  "dependencies": {
+    "netneedle-net-monitor": "file:plugins/net-monitor"
+  }
+}

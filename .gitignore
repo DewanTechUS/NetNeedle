@@ -1,0 +1,48 @@
+# ---- Private notes: never commit ----
+private/
+
+# ---- Signing keys & store credentials: never commit ----
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+*.cer
+key.properties
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+play-service-account*.json
+*service-account*.json
+.env
+.env.*
+
+# ---- Dependencies & build output ----
+node_modules/
+src-tauri/target/
+plugins/*/android/build/
+plugins/*/.build/
+src-tauri/gen/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/release/
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+*.aab
+*.apk
+*.ipa
+*.dmg
+*.msi
+
+# ---- Editors & OS ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
